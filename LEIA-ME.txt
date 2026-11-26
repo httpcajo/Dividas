@@ -1,0 +1,12 @@
+Gestão de dívidas (app instalável)
+
+Ficheiros: index.html, manifest.webmanifest, sw.js, pasta icons.
+
+Como publicar (exemplo Netlify, gratuito)
+1. Abra https://app.netlify.com/drop
+2. Arraste a pasta descompactada para a página.
+3. Abra o endereço https que lhe for dado no Chrome do Android.
+4. Menu ⋮ > "Instalar app".
+
+Alternativas: GitHub Pages ou Cloudflare Pages (precisa de https).
+Os dados ficam guardados no telemóvel onde a app é usada.
